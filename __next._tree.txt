@@ -1,3 +1,3 @@
-:HL["/javinowell-demo/_next/static/chunks/09r3r6g_2kfdi.css","style"]
+:HL["/javinowell-demo/_next/static/chunks/1ad0iykhdp-ne.css","style"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"HISD-GPoqCtZt3wrvRCXn","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"JCt0mBIxEcYw0burSmnCU","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
